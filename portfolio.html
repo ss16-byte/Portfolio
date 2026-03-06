@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shashank | Space-Tech Developer</title>
+    <style>
+        :root {
+            --bg: #050505;
+            --primary: #00d4ff;
+            --secondary: #ff007a;
+            --text: #e0e0e0;
+            --terminal: #50fa7b;
+        }
+        body {
+            margin: 0; padding: 0; background-color: var(--bg); color: var(--text);
+            font-family: 'Courier New', Courier, monospace; line-height: 1.6;
+        }
+        .container { max-width: 900px; margin: 0 auto; padding: 40px 20px; }
+        
+        /* HEADER SECTION */
+        header { border-bottom: 2px solid var(--primary); padding-bottom: 20px; margin-bottom: 40px; }
+        h1 { font-size: 2.5rem; color: var(--primary); margin: 0; text-transform: uppercase; letter-spacing: 2px; }
+        .subtitle { font-size: 1.2rem; color: var(--terminal); margin-top: 5px; }
+        
+        /* TERMINAL BIO SECTION */
+        .terminal-box {
+            background: rgba(0, 20, 40, 0.4); border: 1px solid var(--primary);
+            padding: 20px; border-radius: 5px; margin-bottom: 40px;
+            box-shadow: inset 0 0 10px rgba(0, 212, 255, 0.1);
+        }
+        .terminal-box p { margin: 0 0 10px 0; }
+        .prompt { color: var(--secondary); font-weight: bold; }
+
+        /* PROJECTS GRID */
+        h2 { color: var(--primary); text-transform: uppercase; letter-spacing: 1px; }
+        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; }
+        
+        .card {
+            background: #0a0a0a; border: 1px solid #333; padding: 20px;
+            transition: 0.3s ease; position: relative; overflow: hidden;
+        }
+        .card:hover { border-color: var(--primary); box-shadow: 0 0 15px rgba(0, 212, 255, 0.3); transform: translateY(-5px); }
+        .card h3 { color: var(--text); margin-top: 0; }
+        .card p { font-size: 0.9rem; color: #aaa; }
+        .tech-stack { font-size: 0.8rem; color: var(--secondary); margin-top: 15px; font-weight: bold; }
+        
+        .btn {
+            display: inline-block; margin-top: 15px; padding: 8px 15px;
+            background: transparent; border: 1px solid var(--primary); color: var(--primary);
+            text-decoration: none; font-weight: bold; transition: 0.2s;
+        }
+        .btn:hover { background: var(--primary); color: #000; }
+
+        /* FOOTER */
+        footer { margin-top: 50px; text-align: center; font-size: 0.8rem; color: #555; border-top: 1px solid #222; padding-top: 20px; }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <h1>Shashank</h1>
+            <div class="subtitle">ASPIRING COMPUTATIONAL ASTROPHYSICIST</div>
+        </header>
+
+        <section class="terminal-box">
+            <p><span class="prompt">root@system:~$</span> whoami</p>
+            <p>> I am a researcher and developer bridging the gap between physics, mathematics, and code.</p>
+            <p><span class="prompt">root@system:~$</span> cat current_mission.txt</p>
+            <p>> Preparing for IAT (IISER Aptitude Test). Target: Engineering Sciences at IISER Bhopal.<br>
+               > Long-term objective: Data Science and Space-Tech engineering (Pixxel / ISRO).</p>
+        </section>
+
+        <h2>Mission Logs (Projects)</h2>
+        <div class="grid">
+            
+            <div class="card">
+                <h3>🛰️ Starlink Sentinel</h3>
+                <p>A real-time 3D orbital tracking web application visualizing the telemetry of active satellites over the globe.</p>
+                <div class="tech-stack">CESIUM.JS | SATELLITE.JS | API INTEGRATION</div>
+                <a href="https://ss16-byte.github.io/Satellite-Tracker" class="btn" target="_blank">LAUNCH SENSOR</a>
+            </div>
+
+            <div class="card">
+                <h3>🛡️ Orbital Guard</h3>
+                <p>A kinetic simulation and physics-based arcade logic game modeling collision detection using Euclidean distance formulas.</p>
+                <div class="tech-stack">HTML5 CANVAS | KINEMATIC VECTORS | JS LOGIC</div>
+                <a href="https://ss16-byte.github.io/Game1" class="btn" target="_blank">ENGAGE SHIELD</a>
+            </div>
+
+            <div class="card">
+                <h3>🧠 Project Nexus</h3>
+                <p>An interactive, fuzzy-logic visualization engine that translates natural language parameters into 3D geometric math models.</p>
+                <div class="tech-stack">THREE.JS | NLP PARSING | 3D GEOMETRY</div>
+                <a href="" class="btn" target="_blank">INITIATE NEXUS</a>
+            </div>
+
+        </div>
+
+        <footer>
+            <p>SYSTEM UPTIME: OPTIMAL | LOCATION: INDIA | STATUS: PREPPING FOR MARCH EXAMS</p>
+        </footer>
+    </div>
+
+</body>
+</html>
